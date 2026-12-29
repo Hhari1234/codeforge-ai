@@ -84,7 +84,7 @@ Professional AI code review — bugs, performance, security, code smells, best p
 Automatically create professional README files with installation, usage, API, screenshots, license, and contribution sections.
 
 ### ✅ Phase 6 — Repository Chat (RAG)
-Chat with any repository using ChromaDB, embeddings, LangGraph, and vector search. Ask "Where is login implemented?" or "Explain AuthService."
+Chat with any repository using RAG, HashingVectorizer embeddings, and ChromaDB vector search. Ask "Where is login implemented?" or "Explain AuthService."
 
 ### ✅ Phase 7 — Code Explainer
 Explain code in beginner-friendly language with line-by-line explanation, flowcharts, complexity, and algorithm analysis.
@@ -207,4 +207,4 @@ Private / educational project. No license specified.
 
 ## 🙏 Acknowledgements
 
-Built with **FastAPI**, **React**, **TypeScript**, **Tailwind CSS**, **OpenRouter**, **SQLite**, **ChromaDB**, and **LangGraph**.
+Built with **FastAPI**, **React**, **TypeScript**, **Tailwind CSS**, **OpenRouter**, **SQLite**, **ChromaDB**, and **scikit-learn**.
